@@ -18,3 +18,9 @@ for word in words:
     print(word)
 
 user_input = input("Your answer: ")
+
+if user_input == word:
+   print("GOOD JOB!")
+else:
+   print("Incorrect!")
+mistakes += 1
