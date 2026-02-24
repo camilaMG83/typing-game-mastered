@@ -7,3 +7,8 @@ def typing_mastergame():
         "staphylococci", "bureaucracy", "supercalifragilisticexpialidocious", "autochthonous", "diaphanousa",
         "conscience", "anachronism", "pharaoh", "garrulous", "maintenance"
   ]
+
+random.shuffle(words)
+
+mistakes = 0  
+total_words = len(words)
