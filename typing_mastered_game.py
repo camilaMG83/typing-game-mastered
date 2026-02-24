@@ -12,3 +12,9 @@ random.shuffle(words)
 
 mistakes = 0  
 total_words = len(words)
+
+for word in words:
+    print("\nType this word:")
+    print(word)
+
+user_input = input("Your answer: ")
