@@ -20,10 +20,17 @@ for word in words:
 user_input = input("Your answer: ")
 
 if user_input == word:
-print("GOOD JOB!")
+   print("GOOD JOB!")
 else:
    print("Incorrect!")
 mistakes += 1
 
 correct_words = total_words - mistakes
-    accuracy = (correct_words / total_words) * 100
+accuracy = (correct_words / total_words) * 100
+
+print("\nGame Ove")
+print(f"Mistakes: {mistakes}")
+print(f"Accuracy: {accuracy:.2f}%")
+
+typing_mastergame()
+
