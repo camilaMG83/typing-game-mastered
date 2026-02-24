@@ -28,7 +28,7 @@ mistakes += 1
 correct_words = total_words - mistakes
 accuracy = (correct_words / total_words) * 100
 
-print("\nGame Ove")
+print("\nGame Over")
 print(f"Mistakes: {mistakes}")
 print(f"Accuracy: {accuracy:.2f}%")
 
